@@ -1,0 +1,6 @@
+{
+  "name": "Redline Run",
+  "description": "A top-down coastal highway car dodging game with smooth steering, traffic weaving, and near-miss combos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
